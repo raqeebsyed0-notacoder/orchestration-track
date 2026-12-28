@@ -1,0 +1,13 @@
+{
+  "name": "orchestration-track",
+  "label": "Orchestration Track",
+  "description": "Read only orchestration track snapshot: Kanban jobs, gate audit notes and seat status mapping.",
+  "icon": "Kanban",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/orchestration-track",
+    "position": "after:fleet-capacity"
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}

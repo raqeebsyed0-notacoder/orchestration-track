@@ -1,0 +1,7 @@
+name: orchestration-track
+version: 0.1.0
+description: "Orchestration Track Space: read-only dashboard showing Kanban board jobs, gate audit notes and seat statuses mapped to owner, state, gate and proof fields."
+author: "Raqeeb Syed Hussain (Euphoria)"
+provides_tools: []
+provides_hooks: []
+requires_hermes: ">=0.21"
